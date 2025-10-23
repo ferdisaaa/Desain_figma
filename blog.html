@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css"> </head>
+    <style>
+        
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #21243D;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 680px; 
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header/Navigasi */
+.site-header {
+    padding: 20px;
+    display: flex;
+    justify-content: flex-end; 
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.main-nav {
+    display: flex;
+    gap: 33px; 
+}
+
+.nav-link {
+    font-size: 20px;
+    font-weight: 500;
+    color: #000000; 
+    text-decoration: none;
+}
+
+.nav-link:nth-child(1) { 
+    color: #FF6464; 
+}
+
+
+.page-title {
+    font-size: 44px;
+    font-weight: 900;
+    margin-top: 50px;
+    margin-bottom: 55px;
+}
+
+
+.blog-post {
+    margin-bottom: 30px;
+}
+
+.post-title {
+    font-size: 30px;
+    font-weight: 500;
+    color: #21243D;
+    margin: 0 0 17px 0;
+}
+
+.post-meta {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.date {
+    font-size: 20px;
+    color: #21243D;
+}
+
+.separator {
+    font-size: 20px;
+    color: #000000;
+    margin: 0 20px;
+}
+
+.tags {
+    font-size: 20px;
+    color: #8695A4;
+}
+
+.post-excerpt {
+    font-size: 16px;
+    line-height: 23px;
+    color: #21243D;
+}
+
+.post-divider {
+    border: 0;
+    height: 1px;
+    background: #E0E0E0;
+    margin: 30px 0;
+}
+
+/* style footer  */
+.footer {
+    background-color: #ffffff; 
+    padding: 40px 0;
+    text-align: center;
+    color: #21243D;
+}
+
+
+.link_sosmed {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+}
+
+.logo {
+    display: inline-block; 
+    width: 44px; 
+    height: 44px; 
+    text-decoration: none;
+    line-height: 1; 
+}
+
+.logo img {
+    width: 100%; 
+    height: 100%;
+    object-fit: contain;
+}
+
+
+.copyright-text {
+    font-size: 14px;
+    color: #21243D; 
+    margin: 0;
+}
+    </style>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <a href="blog.html" class="nav-link">Blog</a>
+            <a href="works.html" class="nav-link">Works</a>
+            <a href="#" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Blog</h1>
+
+        <section class="blog-post">
+            <h2 class="post-title">Telkom Luncurkan AI Center for Excellence di Sembilan Kota Strategis
+            </h2>
+            <div class="post-meta">
+                <span class="date">28 agustus 2025</span>
+                <span class="separator">|</span>
+                <span class="tags">telkom</span>
+            </div>
+            <p class="post-excerpt">
+            Direktur IT Digital Telkom Indonesia Faizal Rochmad Djoemadi mengatakan, AI Center of Excellence disebar di sembilan kota strategis yakni, Jakarta, Bandung, Yogyakarta, Malang, Bali, Aceh, Makassar, Labuan Bajo dan Papua. Di sembilan kota besar itu, penggunaan AI meningkat pesat mulai dari pemerintahan, enterprise hingga UMKM. Bahkan AI seakan telah menjadi fomo di kalangan mereka.
+            </p>
+        </section>
+
+        <hr class="post-divider">
+
+        <section class="blog-post">
+            <h2 class="post-title">Jurus Membangun Fondasi TI Perusahaan yang Modern, Tangguh, dan Aman</h2>
+            <div class="post-meta">
+            <span class="date">03 september 2025</span>
+            <span class="separator">|</span>
+            <span class="tags">sindo news</span>
+            </div>
+            <p class="post-excerpt">
+                Salah satu caranya adalah dengan membangun infrastruktur teknologi informasi (TI) yang modern, tangguh, dan aman
+            </p>
+        </section>
+
+        <hr class="post-divider">
+        
+        <section class="blog-post">
+            <h2 class="post-title">Elon Musk Sindir AWS Down Sambil Pamer Layanan Pesan X Chat
+            </h2>
+            <div class="post-meta">
+            <span class="date">21 oktober 2025</span>
+            <span class="separator">|</span>
+            <span class="tags">cnn</span>
+            </div>
+            <p class="post-excerpt">
+            Dalam unggahan lain, ia memamerkan bagaimana X Chat sepenuhnya dienkripsi dan tanpa iklan. Ia juga menyebut tidak memiliki ketergantungan terhadap AWS.
+            </p>
+        </section>
+
+        <hr class="post-divider">
+
+        <section class="blog-post">
+            <h2 class="post-title">AWS Down Bahaya Jika Dimanfaatkan Peretas</h2>
+            <div class="post-meta">
+                <span class="date">21 oktober 2025</span>
+                <span class="separator">|</span>
+                <span class="tags">cnn</span>
+            </div>
+            <p class="post-excerpt">
+                Gangguan besar yang melanda Amazon Web Services pada Senin pagi dan menyebabkan beberapa situs dan layanan besar down disebabkan oleh masalah internal dalam infrastruktur raksasa cloud tersebut.
+            </p>
+        </section>
+    </main>
+
+     <footer class="footer">
+        <div class="link_sosmed">
+            <a href="#" class="logo"><img src="fb 2.webp" alt="Facebook"></a>
+            <a href="#" class="logo"><img src="ig.jpeg" alt="Instagram"></a>
+            <a href="#" class="logo"><img src="git.webp" alt="github"></a>
+            <a href="#" class="logo"><img src="link.webp" alt="LinkedIn"></a>
+        </div>
+        <p class="copyright-text">Copyright &copy;2025 hak cipta dilindungi</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferdi saputra</title>
+    <style>
+body {
+    font-family: Arial, sans-serif; 
+    padding: 0;
+    color: #1a1a2e; 
+}
+
+a {
+    text-decoration: none;
+}
+
+/* style hero & navbar */
+.navbar {
+    display: flex;
+    justify-content: flex-end; 
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 40px; 
+    font-weight: 500;
+}
+
+.navbar a {
+    color: #1a1a2e;
+    font-size: 18px;
+}
+
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 100px; 
+    max-width: 1200px; 
+}
+
+.hero-section .content {
+    flex-basis: 50%; 
+    padding-right: 50px;
+}
+
+.hero-section h1 {
+    font-size: 50px;
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.hero-section h2 {
+    font-size: 40px;
+    color: #1a1a2e;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.hero-section p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+
+.download-button {
+    display: inline-block;
+    padding: 15px 25px;
+    background-color: #ff6b6b; 
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.download-button:hover {
+    background-color: #e85a5a;
+}
+
+.hero-section .image-container {
+    flex-basis: 40%; 
+    display: flex;
+    justify-content: center;
+}
+
+.image-container img {
+    width: 240px; 
+    height: 240px;
+    border-radius: 50%; 
+    object-fit: cover; 
+    border: 5px solid #fff;
+    box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.1);
+}
+ /* style content */
+.organisasi {
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background-color: #e85a5a;
+    color: #fff;
+    padding : 20px;
+}
+
+.content_organisasi {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #fff; 
+            padding: 20px;
+            border-radius: 8px; 
+        }
+
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .header h2 {
+            font-size: 1.5em;
+            color: #333;
+            margin: 0;
+        }
+
+        .header a {
+            text-decoration: none;
+            color: #1a73e8; 
+            font-weight: 600;
+            font-size: 0.9em;
+        }
+
+        
+        .posts-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr; 
+            gap: 20px; 
+        }
+
+        
+        .post-card {
+            background-color: #ffffff;
+            border: 1px solid #e0e6ed;
+            border-radius: 4px;
+            padding: 20px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05); 
+            background-color: #f8fcfd; 
+        }
+
+        .post-card h3 {
+            font-size: 1.25em;
+            font-weight: 700;
+            color: #2c3e50; 
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .post-meta {
+            font-size: 0.85em;
+            color: #7f8c8d;
+            margin-bottom: 15px;
+        }
+
+        .post-isi span {
+            margin-right: 10px;
+        }
+
+        .post-isi .kategori {
+            font-weight: 600;
+            color: #5d6e7f;
+        }
+
+        .post-paragraf {
+            font-size: 0.9em;
+            color: #34495e;
+            line-height: 1.6;
+        }
+
+        
+        @media (max-width: 768px) {
+            .posts-grid {
+                grid-template-columns: 1fr; 
+            }
+        }
+/* style pengalaman */
+.container {
+    max-width: 860px; 
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+
+.work-item {
+    display: flex;
+    gap: 20px; 
+    padding: 20px 0;
+    border-bottom: 1px solid #E0E0E0; 
+}
+
+.work-item:last-child {
+    border-bottom: none; 
+}
+
+.work-image {
+    width: 240px; 
+    height: 180px; 
+    object-fit: cover; 
+    border-radius: 6px;
+}
+
+.work-details h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #21243D;
+}
+
+.tags {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.tahun {
+    background-color: #142850;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 900;
+    padding: 2px 10px;
+    border-radius: 16px;
+    margin-right: 20px;
+}
+
+.category-tag {
+    color: #8695A4;
+    font-size: 20px;
+}
+
+.work-details p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #21243D;
+}
+
+
+@media (max-width: 768px) {
+    .work-item {
+        flex-direction: column; 
+        align-items: center;
+        text-align: center;
+    }
+
+    .work-image {
+        width: 100%; 
+        max-width: 300px;
+        height: auto;
+    }
+    
+    .work-details {
+        text-align: left; 
+        width: 100%;
+        padding-top: 10px;
+    }
+    
+    .work-details h2 {
+        text-align: center; 
+    }
+
+    .tags {
+        justify-content: center; 
+    }
+}
+
+/* style footer */
+.footer {
+    background-color: #ffffff; 
+    padding: 40px 0;
+    text-align: center;
+    color: #21243D;
+}
+
+
+.link_sosmed {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+}
+
+.logo {
+    display: inline-block; 
+    width: 44px; 
+    height: 44px; 
+    text-decoration: none;
+    line-height: 1; 
+}
+
+.logo img {
+    width: 100%; 
+    height: 100%;
+    object-fit: contain;
+}
+
+
+.copyright-text {
+    font-size: 14px;
+    color: #21243D; 
+    margin: 0;
+}
+
+    </style> 
+</head>
+<body>
+    <header class="navbar">
+        <nav>
+            <ul>
+                <li><a href="works.html">Works</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="hero-section">
+        <div class="content">
+            <h1>Hi, I am Ferdi saputra</h1>
+            <h2>AI Engineer </h2>
+            <p>Saya adalah Mahasiswa prodi Teknik Informatika. Sekarang saya semester 3.</p>
+            <a href="#" class="download-button">Tentang lainnya</a>
+        </div>
+        <div class="image-container">
+            <img src="profil.JPG" alt="profil">
+        </div>
+    </main>
+
+    <div class="content_organisasi">
+        <div class="header">
+            <h2>Organisasi</h2>
+            <a href="#">lihat lainnya</a>
+        </div>
+
+        <div class="posts-grid">
+
+            <div class="post-card">
+                <h3>UKM FUTSAL</h3>
+                <div class="post-isi">
+                    <span>19 Feb 2005</span> | <span class="kategori">Ketua</span>
+                </div>
+                <p class="post-paragraf">
+                    Menjabat sebagai Ketua UKM adalah pengalaman transformatif yang mengasah kepemimpinan dan manajemen organisasi. Saya belajar memimpin tim besar, menyelaraskan visi, dan memastikan keberhasilan program kerja, termasuk mengorganisir beberapa acara besar. Tantangan terbesar adalah menjaga motivasi dan kekompakan tim di tengah tekanan. Pengalaman ini memberikan pelajaran berharga tentang pentingnya komunikasi, delegasi, dan resiliensi dalam mencapai tujuan organisasi secara efektif.
+                </p>
+            </div>
+
+            <div class="post-card">
+                <h3>HIMAPRODI TEKNK INFORMATIKA</h3>
+                <div class="post-isi">
+                    <span>3 januari 2025</span> | <span class="kategori">Divisi kekeluargaan</span>
+                </div>
+                <p class="post-paragraf">
+                    Menjadi anggota Divisi Kekeluargaan di Himpunan Mahasiswa Teknik Informatika memberi saya peran sentral dalam membangun ikatan dan suasana suportif antar mahasiswa. Saya bertanggung jawab merancang acara keakraban, gathering, dan mentoring yang sukses meningkatkan partisipasi dan rasa persaudaraan. Pengalaman ini sangat mengasah kemampuan empati, komunikasi interpersonal, dan koordinasi, yang krusial untuk menciptakan lingkungan belajar yang nyaman dan kolaboratif di jurusan.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>Pengalaman</h1>
+
+        <div class="work-item">
+            <img src="tim it.JPG" alt="foto" class="work-image">
+            <div class="work-details">
+                <h2>Panitia Pkkmb 2025 Universitas Harkat Negeri </h2>
+                <div class="tags">
+                    <span class="tahun">2025</span>
+                    <span class="category-tag">Tim IT</span>
+                </div>
+                <p>
+                    Menjadi Tim IT dalam kepanitiaan PKKMB adalah pengalaman yang krusial, di mana saya bertanggung jawab memastikan seluruh infrastruktur teknologi berjalan lancar, termasuk jaringan, sistem registrasi, dan dukungan multimedia. Tantangan utama adalah mengatasi masalah teknis secara real-time. Berkat persiapan dan koordinasi tim yang solid, kami berhasil mendukung PKKMB secara teknologi, menjamin kelancaran acara dan memberikan pengalaman yang efisien bagi mahasiswa baru.
+                </p>
+            </div>
+        </div>
+
+        <div class="work-item">
+            <img src="" alt="foto" class="work-image">
+            <div class="work-details">
+                <h2>Panitia INFOKEN (informatics knowledge)</h2>
+                <div class="tags">
+                    <span class="tahun">2025</span>
+                    <span class="category-tag">TIM IT</span>
+                </div>
+                <p>
+                    Sebagai Tim IT untuk acara INFOKEN (Informatics Knowledge), tanggung jawab utama saya adalah memastikan kesiapan teknis menyeluruh, seperti koneksi internet dan live streaming. Tantangan terbesar adalah menjaga stabilitas sistem di bawah tekanan trafik tinggi. serta mengajarkan pentingnya koordinasi teknis yang presisi untuk kelancaran acara profesional.
+                </p>
+            </div>
+        </div>
+
+        <div class="work-item">
+            <img src="IMG-20241122-WA0021.jpg" alt="foto" class="work-image">
+            <div class="work-details">
+                <h2>LOMBA FUTSAL PIALA HUKUM UNDIP</h2>
+                <div class="tags">
+                    <span class="tahun">2024</span>
+                    <span class="category-tag">Peserta</span>
+                </div>
+                <p>
+                    Berpartisipasi dalam lomba futsal Undip adalah pengalaman berharga yang memadukan kompetisi dan solidaritas tim dan Mewakili universitas. kami menjalani latihan intensif untuk menguji strategi dan kekompakan. Meski menghadapi lawan berat, pengalaman ini mengajarkan nilai kedisiplinan, kerja sama tim yang erat, dan sportivitas tinggi, melampaui hasil akhir dan memperkuat persaudaraan.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="link_sosmed">
+            <a href="#" class="logo"><img src="facebook.png" alt="Facebook"></a>
+            <a href="#" class="logo"><img src="ig.jpeg" alt="Instagram"></a>
+            <a href="#" class="logo"><img src="github.png" alt="github"></a>
+            <a href="#" class="logo"><img src="linkedin.jpeg" alt="LinkedIn"></a>
+        </div>
+        <p class="copyright-text">Copyright &copy;2025 hak cipta dilindungi</p>
+    </footer>
+
+</body>
+</html>

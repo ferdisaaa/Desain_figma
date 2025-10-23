@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>single blog page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        .header {
+            display: flex;
+            justify-content: flex-end; 
+            padding: 20px 50px;
+        }
+        .header a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: #333;
+            font-size: 16px;
+        }
+        .header .works-link {
+            color: #ff007f; 
+            font-weight: bold;
+        }
+        .container {
+            padding: 20px 50px;
+            max-width: 1000px; 
+            margin: 0 auto;
+        }
+        .tag {
+            background-color: #f0f0f0;
+            color: #ff007f; 
+            font-weight: bold;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        .sub-tag {
+            color: #888;
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: block;
+        }
+        .image-placeholder {
+            width: 100%;
+            height: auto;
+            background-color: #f4f4f4;
+            margin-bottom: 40px;
+            border-radius: 8px;
+            display: block;
+            object-fit: contain;
+        }
+        .order-section {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .order-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            width: 300px; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .order-total {
+            display: flex;
+            justify-content: space-between;
+            padding-top: 15px;
+            border-top: 1px dashed #ddd;
+            margin-top: 15px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .footer {
+    background-color: #ffffff; 
+    padding: 40px 0;
+    text-align: center;
+    color: #21243D;
+}
+
+
+.link_sosmed {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+}
+
+.logo {
+    display: inline-block; 
+    width: 44px; 
+    height: 44px; 
+    text-decoration: none;
+    line-height: 1; 
+}
+
+.logo img {
+    width: 100%; 
+    height: 100%;
+    object-fit: contain;
+}
+
+
+.copyright-text {
+    font-size: 14px;
+    color: #21243D; 
+    margin: 0;
+}
+        
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <a href="#">Blog</a>
+        <a href="#" class="works-link">Works</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="container">
+        <h1>Berbeda Dengan Sri Mulyani, Begini Jawaban Menkeu Purbaya Soal Wacana Kenaikan Gaji ASN dan PPPK</h1>
+
+        <div>
+            <span class="tag">2025</span>
+            <span class="sub-tag">sumber lain</span>
+        </div>
+
+        <p>
+            Menkeu Purbaya mengaku belum mendengar detail rencana kenaikan gaji ASN pada tahun depan.
+            Maka dari itu, Menkeu Purbaya belum bisa memberikan jawaban pasti soal wacana tersebut.
+        </p>
+
+        <img src="menkeu.jpeg" alt="foto menteri" class="image-placeholder">
+
+        <h2>Fakta Sanksi untuk 5 Anggota KPU yang Pakai Jet Pribadi, Gunakan APBN Rp 90 Miliar</h2>
+        <div>
+            <span class="tag">2025</span>
+            <span class="sub-tag">kompas</span>
+        </div>
+        <p>
+            Dewan Kehormatan Penyelenggara Pemilu (DKPP) resmi menjatuhkan sanksi peringatan keras kepada Ketua dan empat anggota Komisi Pemilihan Umum (KPU).
+            Kelimanya dikenakan sanksi peringatan keras setelah puluhan kali perjalanan dinas menggunakan jet pribadi saat pemilihan umum (Pemilu) 2024.
+        </p>
+
+        <img src="kpu.jpeg" alt="foto kpu" class="image-placeholder" style="height: 300px; object-fit: cover;">
+
+
+    </div>
+
+    <footer class="footer">
+        <div class="link_sosmed">
+            <a href="#" class="logo"><img src="fb 2.webp" alt="Facebook"></a>
+            <a href="#" class="logo"><img src="ig.jpeg" alt="Instagram"></a>
+            <a href="#" class="logo"><img src="git.webp" alt="github"></a>
+            <a href="#" class="logo"><img src="link.webp" alt="LinkedIn"></a>
+        </div>
+        <p class="copyright-text">Copyright &copy;2025 hak cipta dilindungi</p>
+    </footer>
+
+</body>
+</html>
